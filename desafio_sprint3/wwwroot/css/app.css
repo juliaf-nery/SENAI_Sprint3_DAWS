@@ -1,0 +1,71 @@
+:root {
+  --cacau: #3b2a2a;
+  --framboesa: #b8264f;
+  --framboesa-escura: #971e40;
+  --pistache: #dfe9d6;
+  --fundo: #f7f7f2;
+  --cor-doce: #b8264f;
+  --cor-salgada: #a8641f;
+  --cor-bebida: #2f7f79;
+  --cor-outra: #6b6b6b;
+}
+
+body {
+  background: var(--fundo);
+  color: var(--cacau);
+  font-family: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Bricolage Grotesque", "Source Sans 3", system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.app-nav { background: var(--cacau); }
+.app-nav .navbar-brand { font-weight: 700; font-size: 1.35rem; }
+.app-nav .nav-link.active { color: #fff; border-bottom: 2px solid var(--framboesa); }
+
+.btn-brand { background: var(--framboesa); border-color: var(--framboesa); color: #fff; }
+.btn-brand:hover, .btn-brand:focus { background: var(--framboesa-escura); border-color: var(--framboesa-escura); color: #fff; }
+.btn-brand:disabled { background: var(--framboesa); border-color: var(--framboesa); color: #fff; opacity: .55; }
+.btn-outline-brand { border-color: var(--framboesa); color: var(--framboesa); }
+.btn-outline-brand:hover, .btn-outline-brand:focus { background: var(--framboesa); color: #fff; }
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid rgba(184, 38, 79, .45);
+  outline-offset: 2px;
+}
+
+/* Filtros por categoria */
+.chip { border: 1px solid #cfcbc0; background: #fff; color: var(--cacau); border-radius: 999px; padding: .3rem .9rem; }
+.chip.ativo { background: var(--cacau); border-color: var(--cacau); color: #fff; }
+
+/* Cada categoria tem a sua cor: a faixa lateral do card mostra a que grupo ele pertence */
+.secao-categoria { margin-bottom: 2rem; }
+.secao-categoria h2 { font-size: 1.35rem; margin-bottom: .75rem; }
+
+.produto-card { background: #fff; border: 1px solid #e4e1d6; border-left: 6px solid var(--cor-outra); border-radius: 6px; height: 100%; display: flex; flex-direction: column; }
+.produto-card.cat-doce { border-left-color: var(--cor-doce); }
+.produto-card.cat-salgada { border-left-color: var(--cor-salgada); }
+.produto-card.cat-bebida { border-left-color: var(--cor-bebida); }
+.produto-card .corpo { padding: 1rem 1rem .5rem; flex: 1; }
+.produto-card .rodape { padding: .5rem 1rem 1rem; display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.produto-card h3 { font-size: 1.05rem; margin: 0 0 .35rem; }
+.produto-card p { font-size: .92rem; color: #6a5a58; margin: 0; }
+.preco { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.25rem; }
+.esgotado { opacity: .6; }
+
+/* Carrinho */
+.item-carrinho { border-bottom: 1px solid #e4e1d6; padding: .75rem 0; }
+.qtd-ctl button { width: 2rem; padding: 0; }
+.aviso-estimativa { font-size: .85rem; color: #6a5a58; }
+
+/* Administração */
+.painel { background: #fff; border: 1px solid #e4e1d6; border-radius: 6px; padding: 1.25rem; }
+.table > :not(caption) > * > * { vertical-align: middle; }
+.nav-tabs .nav-link { color: var(--cacau); }
+.nav-tabs .nav-link.active { color: var(--framboesa); font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
