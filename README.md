@@ -32,7 +32,8 @@ Tema: *Sistema de Pedidos de Lanchonete*. O cliente escolhe itens na vitrine, ad
 | Perfil | E-mail | Senha |
 |---|---|---|
 | Admin | `admin@edoce.com` | `Admin@123` |
-| Cliente | `cliente@edoce.com` | `Cliente@123` |
+| Cliente 1 | `cliente@edoce.com` | `Cliente@123` |
+| Cliente 2 | `moose@edoce.com` | `Moose@123` |
 
 ## Endpoints
 
